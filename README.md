@@ -227,4 +227,6 @@ Project code is released under the **[MIT License](LICENSE)**. External software
 
 **Developed by Giulia Pietrangeli, Lorenzo Musso and Giulia Macarra.**
 
+---
+
 See [English paths and legacy assets](docs/PATH_MIGRATION.md) for the source-name migration and private-asset compatibility.
