@@ -1,0 +1,208 @@
+{
+  "scripts/fusion/rank_fusion.py": [],
+  "scripts/analysis/ferrara_statistics.py": [],
+  "scripts/analysis/ferrara_attention.py": [
+    "scripts/networks/dual_overlap.py",
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/analysis/detector_leakage_audit.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/image_cnn.py",
+    "scripts/generation/generate_ferrara_train_validation.py"
+  ],
+  "scripts/analysis/external_detector_diagnostics.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/external_test.py"
+  ],
+  "scripts/protocol/finger_protocol.py": [],
+  "scripts/classical/nbis_support.py": [],
+  "scripts/verification/mcc.py": [
+    "scripts/evaluation/geometry_paths.py",
+    "scripts/evaluation/mcc_matching.py"
+  ],
+  "scripts/networks/resnet_factory.py": [
+    "scripts/generation/fingerprint_preprocessing.py"
+  ],
+  "scripts/networks/identifier_factory.py": [
+    "scripts/fusion/rank_fusion.py",
+    "scripts/networks/dual_overlap.py",
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/networks/continue_ferrara_training.py": [
+    "scripts/networks/ferrara_training_v2.py"
+  ],
+  "scripts/networks/ferrara_training_v2.py": [
+    "scripts/classical/nbis_support.py",
+    "scripts/generation/regional_hypotheses.py",
+    "scripts/networks/dual_overlap.py",
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/networks/training_support.py": [
+    "scripts/generation/fingerprint_preprocessing.py",
+    "scripts/networks/resnet_factory.py"
+  ],
+  "scripts/networks/ferrara_overlap_ablation.py": [
+    "scripts/networks/ferrara_training_v2.py"
+  ],
+  "scripts/networks/gallery_preprocessing.py": [
+    "scripts/generation/fingerprint_preprocessing.py",
+    "scripts/networks/identifier_factory.py",
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/networks/dual_overlap.py": [
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/networks/dual_donor_model.py": [
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/networks/multiseed_overlap_ablation.py": [
+    "scripts/networks/ferrara_overlap_ablation.py"
+  ],
+  "scripts/open_set/ferrara_validation.py": [
+    "scripts/evaluation/ferrara_network_fusion.py"
+  ],
+  "scripts/open_set/pretrained_validation.py": [
+    "scripts/open_set/ferrara_validation.py"
+  ],
+  "scripts/open_set/ferrara_test.py": [
+    "scripts/open_set/ferrara_validation.py"
+  ],
+  "scripts/open_set/targeted_rejection_validation.py": [
+    "scripts/open_set/ferrara_validation.py"
+  ],
+  "scripts/open_set/frozen_external.py": [
+    "scripts/open_set/ferrara_validation.py"
+  ],
+  "scripts/open_set/pretrained_test.py": [
+    "scripts/open_set/ferrara_test.py",
+    "scripts/open_set/pretrained_validation.py"
+  ],
+  "scripts/open_set/targeted_rejection_test.py": [
+    "scripts/open_set/ferrara_validation.py"
+  ],
+  "scripts/evaluation/ferrara_network_fusion.py": [
+    "scripts/evaluation/ferrara_inference.py",
+    "scripts/fusion/rank_fusion.py"
+  ],
+  "scripts/evaluation/ferrara_network_verification.py": [
+    "scripts/evaluation/ferrara_network_fusion.py",
+    "scripts/evaluation/verification_support.py"
+  ],
+  "scripts/evaluation/pair_scoring.py": [],
+  "scripts/evaluation/offgrid_pilot.py": [
+    "scripts/classical/nbis_support.py",
+    "scripts/evaluation/ferrara_network_fusion.py",
+    "scripts/generation/ferrara_image_v2.py",
+    "scripts/generation/regional_hypotheses.py",
+    "scripts/networks/ferrara_training_v2.py"
+  ],
+  "scripts/evaluation/external_chimera_test.py": [
+    "scripts/classical/nbis_support.py",
+    "scripts/evaluation/ferrara_network_fusion.py",
+    "scripts/generation/regional_hypotheses.py",
+    "scripts/networks/ferrara_training_v2.py"
+  ],
+  "scripts/evaluation/external_authentic.py": [
+    "scripts/classical/nbis_support.py",
+    "scripts/evaluation/ferrara_inference.py",
+    "scripts/evaluation/mcc_matching.py",
+    "scripts/networks/ferrara_training_v2.py"
+  ],
+  "scripts/evaluation/verification_support.py": [
+    "scripts/evaluation/verification_metrics.py"
+  ],
+  "scripts/evaluation/verification_metrics.py": [],
+  "scripts/evaluation/ferrara_inference.py": [
+    "scripts/classical/nbis_support.py",
+    "scripts/evaluation/mcc_matching.py",
+    "scripts/evaluation/pair_scoring.py",
+    "scripts/generation/regional_hypotheses.py",
+    "scripts/networks/dual_donor_model.py",
+    "scripts/networks/gallery_preprocessing.py",
+    "scripts/networks/identifier_factory.py",
+    "scripts/networks/training_support.py"
+  ],
+  "scripts/evaluation/geometry_paths.py": [
+    "scripts/classical/nbis_support.py"
+  ],
+  "scripts/evaluation/mcc_matching.py": [
+    "scripts/evaluation/geometry_paths.py"
+  ],
+  "scripts/detection/image_cnn.py": [
+    "scripts/detection/baseline_ml.py"
+  ],
+  "scripts/detection/external_crop_roc_comparison.py": [
+    "scripts/detection/baseline_ml.py"
+  ],
+  "scripts/detection/external_test.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/image_cnn.py",
+    "scripts/generation/generate_ferrara_train_validation.py"
+  ],
+  "scripts/detection/validation_perturbations.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/image_cnn.py"
+  ],
+  "scripts/detection/test_crop.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/frozen_test.py",
+    "scripts/detection/image_cnn.py"
+  ],
+  "scripts/detection/crop_comparison.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/image_cnn.py",
+    "scripts/detection/validation_perturbations.py"
+  ],
+  "scripts/detection/frozen_test.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/image_cnn.py",
+    "scripts/generation/generate_ferrara_train_validation.py"
+  ],
+  "scripts/detection/baseline_ml.py": [
+    "scripts/detection/ridge_features.py"
+  ],
+  "scripts/detection/external_crop_test.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/image_cnn.py",
+    "scripts/generation/generate_ferrara_train_validation.py"
+  ],
+  "scripts/detection/multiseed_crop.py": [
+    "scripts/detection/baseline_ml.py",
+    "scripts/detection/crop_comparison.py",
+    "scripts/detection/image_cnn.py"
+  ],
+  "scripts/detection/nonlinear_ml.py": [
+    "scripts/detection/baseline_ml.py"
+  ],
+  "scripts/detection/ridge_features.py": [],
+  "scripts/pretrained/verification.py": [
+    "scripts/evaluation/ferrara_network_verification.py"
+  ],
+  "scripts/pretrained/afr_validation.py": [
+    "scripts/pretrained/validation.py"
+  ],
+  "scripts/pretrained/fusion_validation.py": [
+    "scripts/evaluation/ferrara_network_fusion.py"
+  ],
+  "scripts/pretrained/selected_test.py": [
+    "scripts/evaluation/ferrara_network_fusion.py",
+    "scripts/pretrained/afr_validation.py",
+    "scripts/pretrained/validation.py"
+  ],
+  "scripts/pretrained/validation.py": [
+    "scripts/classical/nbis_support.py"
+  ],
+  "scripts/generation/fingerprint_preprocessing.py": [],
+  "scripts/generation/regional_hypotheses.py": [],
+  "scripts/generation/generate_ferrara_train_validation.py": [
+    "scripts/generation/ferrara_image_v2.py"
+  ],
+  "scripts/generation/ferrara_primitives.py": [],
+  "scripts/generation/ferrara_image_v2.py": [
+    "scripts/generation/ferrara_primitives.py"
+  ],
+  "scripts/generation/generate_external_ferrara.py": [
+    "scripts/generation/ferrara_image_v2.py",
+    "scripts/generation/generate_ferrara_train_validation.py"
+  ]
+}

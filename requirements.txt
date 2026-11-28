@@ -1,0 +1,2 @@
+# Install the source checkout and declared Python dependencies.
+-e .

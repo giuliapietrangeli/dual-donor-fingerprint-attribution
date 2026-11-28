@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "excluded_groups": [
+    [
+      18,
+      26,
+      76,
+      99
+    ],
+    [
+      38,
+      75,
+      78,
+      93
+    ],
+    [
+      29,
+      42,
+      56,
+      89
+    ],
+    [
+      5,
+      15,
+      46,
+      87
+    ],
+    [
+      2,
+      16,
+      31,
+      35
+    ]
+  ],
+  "gallery_size": 16,
+  "scope": "validation calibration only",
+  "proposal": "NBIS harmonic, neural max assignment, RRF85/15; ties abstain; NBIS singleton fallback when no pair",
+  "rejection": "Max regional/head support per proposed ID. Mix combines empirical impostor CDFs of the two supports weighted 85/15.",
+  "operating_target": "FPIR <= 5% on validation queries with both donors absent; smallest feasible threshold",
+  "proposal_weights": [
+    0.5,
+    0.65,
+    0.75,
+    0.85,
+    0.95
+  ],
+  "rejection_weights": [
+    0.5,
+    0.65,
+    0.75,
+    0.85,
+    0.95,
+    1.0
+  ]
+}

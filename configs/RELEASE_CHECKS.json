@@ -1,0 +1,15 @@
+{
+  "isolated_stage_imports": {
+    "passed": 37,
+    "total": 37
+  },
+  "math_tests": 4,
+  "synthetic_model_forward": true,
+  "symmetric_loss_checked": true,
+  "full_training_or_benchmark_rerun": false,
+  "biometric_assets_included": false,
+  "original_project_modified": false,
+  "path_compatibility_tests": 5,
+  "renamed_checkout_checked": true,
+  "legacy_asset_import_fixture_checked": true
+}

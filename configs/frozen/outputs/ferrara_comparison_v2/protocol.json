@@ -1,0 +1,74 @@
+{
+  "parameters": {
+    "version": "ferrara_image_v2",
+    "sigmoid_mu": 15.0,
+    "sigmoid_tau": 0.3,
+    "orientation_map": "transport original map and reliability; nearest-neighbour",
+    "alignment_rotation_degrees": [
+      -45,
+      45,
+      5
+    ],
+    "translation_pixels": [
+      -80,
+      80,
+      4
+    ],
+    "cut_degrees": [
+      0,
+      177,
+      3
+    ],
+    "minimum_overlap": 0.6,
+    "band_pixels": 30,
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "substitutions": [
+      "MINDTCT minutiae",
+      "single-profile spectral frequencies",
+      "local foreground segmentation and finite alignment search"
+    ]
+  },
+  "test_only": true,
+  "no_training": true,
+  "methods": [
+    "NBIS globale",
+    "NBIS regionale",
+    "DualeOverlap",
+    "Frammenti",
+    "NBIS regionale + DualeOverlap",
+    "NBIS regionale + Frammenti",
+    "MCC globale",
+    "MCC regionale",
+    "MCC regionale + DualeOverlap",
+    "MCC regionale + Frammenti",
+    "NBIS globale + MCC globale",
+    "NBIS regionale + MCC regionale"
+  ],
+  "thresholds": "unchanged original validation",
+  "comparison": "common subset of all three; all 1520 generation attempts retained separately",
+  "hashes": {
+    "scripts/valutazione/confronto_ferrara_v2.py": "a33d9f2fe9d318c5f54432af98fee5e65e6fbd9f98cdf5ad32576bcce4e4bb14",
+    "scripts/chimere/ferrara_image_v2.py": "73326cfa24583f8c3ebd78a322b0c7b3f92178d61d1f0f715e5168b55e9e802e",
+    "scripts/chimere/genera_ferrara_test_fvc2002.py": "5704285df4529a3f027a5d8b2778f9f1478208aaa4b746265e49829ea0b7ed26",
+    "scripts/chimere/pilota_ferrara.py": "7e5a4aea376fa2d1dcca494c2bd699c555882023eff69017983ddf0a24290821",
+    "scripts/valutazione/trasferimento_ferrara.py": "59bcda1ad42ea29f5a800397b176169eca87da6ac23c5884a1258461cdb9da0a",
+    "scripts/valutazione/verifiche_ferrara.py": "ffeefaf15e5b6fcf46c223ae7b23b65d698896c40ead1d34aa4a7440cb9e4629",
+    "scripts/verifica_1a1/benchmark_completo.py": "2916d460693ae9fcf1d89ec767b03d662f87f2a13ff585fe3bfde04600e8adce",
+    "scripts/verifica_coppie/benchmark_completo.py": "35250244dd28a60c7fbb217f74452167c0977bdda16b2943d19aa3311e409419",
+    "scripts/esterni/mcc/afis-1.2.5-py3-none-macosx_11_0_arm64.whl": "bb9f8360958fcc8888c0587a8c5489d3a1975fce7e52e08944e58c764f4603fd",
+    "scripts/esterni/nbis/bin/mindtct": "c721484668787446229080f4a86adda8da7bd9a3f2b5ea24a7f9f44d4f165f91",
+    "scripts/esterni/nbis/bin/bozorth3": "49017d499ee8e702479ca6e25fb41da3776c45533ebe81e679b1a976fc5bdf49",
+    "data/protocollo_a_v1/piano_fusioni.csv": "ea1300ab97204b22b94431411b93555be3d472fe6ded0934d8442782433ca8df",
+    "outputs/test_finale_v1/nbis/fusioni.json": "09c9095c5925c2f92affe34c02b130f80fd856f1e329e381682a0a6d0bc7d418",
+    "outputs/test_finale_v1/nbis/protocol.json": "f24f12b88f5082f7ce68e37e9ee20093b49f54da3b36a201f1b9ee3cd6aa94dc",
+    "outputs/open_set_benchmark_completo_v1/scelte_validation.json": "1f4a6ecd794d9b29c4db32c0966b69a4b0ff9de93d092494756e0e4b92d52054",
+    "outputs/verifica_1a1_completa_v1/calibrazione_validation.json": "0ab33c70fbb5a3c1f4a65452cce9379ad8bff3501030010001b27edf1755e7bd",
+    "outputs/verifica_coppie_completa_v1/soglie_validation.json": "c3c79b20c0c37df1247283b03349087bb1673068c99bea143e4c5bcbd059df66",
+    "outputs/reti/duali_6000/DualeOverlap/best.pt": "bb805d51dc169e814f035f930b40deb1ed1b272f7da3ae0adce17dece9fa0d76",
+    "outputs/reti/confronto_closed_v1/Frammenti/last.pt": "d29e37e2a53a491cb353a2d3b96c686d75c0515f0b6aa70f958c019c16efda95"
+  }
+}

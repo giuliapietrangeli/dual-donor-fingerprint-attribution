@@ -1,0 +1,187 @@
+[
+  {
+    "file": "scripts/analysis/detector_leakage_audit.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/analysis/external_detector_diagnostics.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/analysis/ferrara_attention.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/analysis/ferrara_statistics.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/baseline_ml.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/crop_comparison.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/external_crop_roc_comparison.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/external_crop_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/external_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/frozen_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/image_cnn.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/multiseed_crop.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/nonlinear_ml.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/test_crop.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/detection/validation_perturbations.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/evaluation/external_authentic.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/evaluation/external_chimera_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/evaluation/ferrara_network_fusion.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/evaluation/ferrara_network_verification.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/evaluation/offgrid_pilot.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/generation/generate_external_ferrara.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/networks/continue_ferrara_training.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/networks/ferrara_overlap_ablation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/networks/ferrara_training_v2.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/networks/multiseed_overlap_ablation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/ferrara_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/ferrara_validation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/frozen_external.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/pretrained_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/pretrained_validation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/targeted_rejection_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/open_set/targeted_rejection_validation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/pretrained/afr_validation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/pretrained/fusion_validation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/pretrained/selected_test.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/pretrained/validation.py",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "file": "scripts/pretrained/verification.py",
+    "ok": true,
+    "error": ""
+  }
+]

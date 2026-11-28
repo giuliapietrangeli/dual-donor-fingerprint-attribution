@@ -1,0 +1,502 @@
+[
+  {
+    "file": ".gitattributes",
+    "sha256": "169bea22435249efbbe5ad3d0ca4551d23a3ff64125c532db5f692f58ca0016a"
+  },
+  {
+    "file": ".github/workflows/source-checks.yml",
+    "sha256": "d035d79d0973ba799bdd17eff64bfefca311c38a3afdccebf48e3e151b646032"
+  },
+  {
+    "file": ".gitignore",
+    "sha256": "6c8595eca249128c11084e3ceea270ecdc8cbb96f721351756a81157c34081e4"
+  },
+  {
+    "file": "LICENSE",
+    "sha256": "f0b26861f9ca6ca32bd78c71062caf1de0b7914b6152118fe1bd6f0269b5a46b"
+  },
+  {
+    "file": "README.md",
+    "sha256": "45f234fec4633cf16fa721a619b6ad2a485558ce3c2e603cfd0e4682fe7cca16"
+  },
+  {
+    "file": "THIRD_PARTY.md",
+    "sha256": "fed06ad3405ba88701af64ea887a7c405afb8aefaa0c4a0fbbab12d2b99f2363"
+  },
+  {
+    "file": "configs/RELEASE_CHECKS.json",
+    "sha256": "a21515f64eef63b3bfdef023d5f363707c010826fe3caeac52f7469b12c6cb10"
+  },
+  {
+    "file": "configs/dependency_graph.json",
+    "sha256": "cd101a55fc7ca0ee0345df40ac37e185e4437860f5fdd14d63c990e40641e939"
+  },
+  {
+    "file": "configs/frozen/outputs/ferrara_comparison_v2/protocol.json",
+    "sha256": "38c0f144e67ba550698cec12a16a51b169a5886f4744c009837d0988a219ba7b"
+  },
+  {
+    "file": "configs/frozen/outputs/ferrara_network_closed_set_v1/validation_choices.json",
+    "sha256": "c7a5be72f33ffe628f5a707d8bb5d4bf357a92abc419e6034002d7e74f52a04e"
+  },
+  {
+    "file": "configs/frozen/outputs/ferrara_network_verification_v1/validation_thresholds.json",
+    "sha256": "0214dc0a6a51d85d89f35d35c83bb180c5168f5de7873a70cb06159ae56d23d8"
+  },
+  {
+    "file": "configs/frozen/outputs/networks/ferrara_v2_continuation/completed.json",
+    "sha256": "77ad78613c8c5429d6054833274dd19c46faa7f3fea4921f5341b08969d3d891"
+  },
+  {
+    "file": "configs/frozen/outputs/open_set_ferrara_test_v1/test_groups.json",
+    "sha256": "f98c7f171d7fc6bf2895c3918579a936459591a9698bd0f1882be683674dfc11"
+  },
+  {
+    "file": "configs/frozen/outputs/open_set_mix_validation_v1/protocol.json",
+    "sha256": "7b14b69915b109630b89b40e7924cc6e4b876e68c93a33f7eef2fad6fb26ef64"
+  },
+  {
+    "file": "configs/frozen/outputs/open_set_targeted_rejection_validation_v1/frozen_candidate.json",
+    "sha256": "c3b8143b5c265ad5637336eb31d3b724a0c5e284c3bc0ae1181fdf153b6c5e46"
+  },
+  {
+    "file": "configs/import_checks.json",
+    "sha256": "928831cc4742037ce3811c83111802a08a0a4d89491b1e72348b347dcefb1a57"
+  },
+  {
+    "file": "configs/path_migration.json",
+    "sha256": "25469e21eab7008bc7bf409a5fbce324b71c6a5274527af332c8c73897fb93c3"
+  },
+  {
+    "file": "configs/protocol_a_v1/excluded_duplicates.csv",
+    "sha256": "27aae6cf9c8e8a326398004195ba0ca974012c877e30b61ed77f9f50937b54e7"
+  },
+  {
+    "file": "configs/protocol_a_v1/fingers.json",
+    "sha256": "95f58958d823f10045c3b5de2e293d625ae216d3d3f84bfb058975e829632057"
+  },
+  {
+    "file": "configs/protocol_a_v1/gallery.csv",
+    "sha256": "894e2e4c5c5a09a637dc628e251d52ab721cf4c48232f2b16030cb8f63382c33"
+  },
+  {
+    "file": "configs/protocol_a_v1/images.csv",
+    "sha256": "5b4fbf32112d47f09618de4ff629018a2ff188d9d2a147efcac31833e812ddd6"
+  },
+  {
+    "file": "configs/protocol_a_v1/metrics.json",
+    "sha256": "26c829fb5f0e76a6387d11fa45a3c198d4a047e34f9d484f871ee1c8b906fc9a"
+  },
+  {
+    "file": "configs/protocol_a_v1/pair_plan.csv",
+    "sha256": "ea1300ab97204b22b94431411b93555be3d472fe6ded0934d8442782433ca8df"
+  },
+  {
+    "file": "configs/protocol_a_v1/protocol.json",
+    "sha256": "e20fc7c2a9424ea82e86445c130ed5cfb4452befd71906dc6b824bb124b94397"
+  },
+  {
+    "file": "configs/protocol_a_v1/query.csv",
+    "sha256": "b9194a3c853f84062135d808ded13c4cc2dfd50f814cf3ad15b3841585b78476"
+  },
+  {
+    "file": "configs/protocol_a_v1/training.csv",
+    "sha256": "67d638ee112b2a4459ae4c8dcecb167d1e7fda34f603eaa455625d41e50281cd"
+  },
+  {
+    "file": "configs/reference_environment.json",
+    "sha256": "5e77b34176d19410e409aeeb551d8a308155cd05d822c641c29ccbe867ca0799"
+  },
+  {
+    "file": "configs/source_manifest.json",
+    "sha256": "6469f9603776bd0061f488cac5f2add5122beb5879864bb84883586da4148ab8"
+  },
+  {
+    "file": "configs/translation_notes.json",
+    "sha256": "e3ff3d2ac69f8aad4b0ecfd9420f8f17f95288473ee4cda76e36f35fa5a474e7"
+  },
+  {
+    "file": "demo/LAUNCH_DEMO.command",
+    "sha256": "8714ca87fcdd895999cf6e49261603bed79d568f95e07353d555cac355260fbe"
+  },
+  {
+    "file": "demo/border_crop_diagnostics.py",
+    "sha256": "5731bbdf28737d2999e5123ab300d359d2779be63670faf95ded9b9076d069b5"
+  },
+  {
+    "file": "demo/border_diagnostics.py",
+    "sha256": "6a201b3546da30bfce5193e57f6c9587970f304a2074ef22027796787d5a23e5"
+  },
+  {
+    "file": "demo/catalog.py",
+    "sha256": "b6b9cc34b972f6c145faf28fb2f6f5c85b9abc7224044a491efec30a72dfcaac"
+  },
+  {
+    "file": "demo/check_demo_v2.py",
+    "sha256": "e392ee62ff96f7e30cc5505372022c2fe44db81fef1163723353e2015c58068c"
+  },
+  {
+    "file": "demo/check_http.py",
+    "sha256": "4a11dd60ab19f9162ebfbd0c034d942860a1ab55e6bac9cb5b1c65cf4c0be553"
+  },
+  {
+    "file": "demo/check_live_v3.py",
+    "sha256": "ae8802054a6ae6121ea419971d790b3f91b1f1ad3ea1f30983a8e9ddbc0d03c9"
+  },
+  {
+    "file": "demo/crop_authentic.py",
+    "sha256": "84041548fb433da1709bf8edf37221cc67e302e452e85795e1f06d3212c102a6"
+  },
+  {
+    "file": "demo/engine.py",
+    "sha256": "72198f24631e31f8871449f0cd5bf7f0b822fa8eb043876edeed870cdc449739"
+  },
+  {
+    "file": "demo/live.py",
+    "sha256": "b57227cce747230cb993b67560155cf74abee25ca8073f882801c633cb7ef3b9"
+  },
+  {
+    "file": "demo/server.py",
+    "sha256": "55f6220a397107fb8f67efecfc2573ee89eb79e2a1e9bb62797ac4a6389566e6"
+  },
+  {
+    "file": "demo/web/app.js",
+    "sha256": "646bfb0cfc34c25d86f29a08134a8c99c5ec6fd6701d6d386c3c281b308098d7"
+  },
+  {
+    "file": "demo/web/index.html",
+    "sha256": "ace607191f72dd14f3037f34f482fbbc3583715e66edb8c017185edc593b0071"
+  },
+  {
+    "file": "demo/web/style.css",
+    "sha256": "e9999ac22d9ec32ae0fe2b8b99050a5051504d27beed35a7389f32cc00245eb0"
+  },
+  {
+    "file": "docs/ARCHITECTURE.md",
+    "sha256": "b3b1188f81a9f2d3f19ad6dc7cea20579141725e08a593fe9dd379f936d3368f"
+  },
+  {
+    "file": "docs/ASSETS.md",
+    "sha256": "40d4338493ad4449e9ec308f9413055c8c4e9e65a2baf8f18c006aad95046876"
+  },
+  {
+    "file": "docs/PATH_MIGRATION.md",
+    "sha256": "fc20ed850e1c46fbc453bfad1d806d584cb77af21cf6ba54798650af3ca08889"
+  },
+  {
+    "file": "docs/REPORT.md",
+    "sha256": "3f4c4667307450ba361babfec77fc9caf47f0de329edb0525ea6f483cdc448fa"
+  },
+  {
+    "file": "docs/REPRODUCTION.md",
+    "sha256": "90d683423f09641aca966e7b597771388fbcb5e23d644eaf4e21dae64ce02380"
+  },
+  {
+    "file": "pyproject.toml",
+    "sha256": "e5c3803db37ca4eae563e354a2b7496744cf0edc0e5c0b9a75a677baaa5a1a69"
+  },
+  {
+    "file": "repository_paths.py",
+    "sha256": "7730be85f7c47642cc26d9f8b38ae776537f5763a3183d3cfb32e4fd3d46c222"
+  },
+  {
+    "file": "requirements.txt",
+    "sha256": "029b78388083c268cc737dde3baf844d576edfe64fbf7f255092085e83f39a8a"
+  },
+  {
+    "file": "results/REPORTED_TABLES.md",
+    "sha256": "bd0f4ef1445340ef9ec4f6a75e2aca9b86fae8b662d4355400bccd6d3eca93b6"
+  },
+  {
+    "file": "scripts/analysis/detector_leakage_audit.py",
+    "sha256": "4b8af06f4a75e4eadfcde3b0043188ad44b0e895d97d05dc28fd6ea92540e993"
+  },
+  {
+    "file": "scripts/analysis/external_detector_diagnostics.py",
+    "sha256": "8fde488bfa2ea79bc1c67bdbf510db1d91e950250f128fc6977c164814e88752"
+  },
+  {
+    "file": "scripts/analysis/ferrara_attention.py",
+    "sha256": "eba1419980a663eeebf8a910c4f9c4594188964900e81e4d61f8e6d9221cd586"
+  },
+  {
+    "file": "scripts/analysis/ferrara_statistics.py",
+    "sha256": "ee22cbe68761db07c9f2f2bba0a81c7ecbead89bc90204ad68fc5e108add24d8"
+  },
+  {
+    "file": "scripts/classical/nbis_support.py",
+    "sha256": "1375da52ef719bdbdbe59c1719a5462befdb3920e3482c7fae6a4ddd7fdfc6c0"
+  },
+  {
+    "file": "scripts/detection/baseline_ml.py",
+    "sha256": "6a0c913bb1dde654c699f95b465a5e218e877080903d406be1ae9c1ba95343ad"
+  },
+  {
+    "file": "scripts/detection/crop_comparison.py",
+    "sha256": "9f5d05413a8dfe3fdf66f7268a0b859efe793d753bd3437088efb1e5d1cd76ba"
+  },
+  {
+    "file": "scripts/detection/external_crop_roc_comparison.py",
+    "sha256": "6bb40c7505ea8fefc6517d96ea2d72b4c6ff45fdc1d1fdcf5a29cfe0a2474561"
+  },
+  {
+    "file": "scripts/detection/external_crop_test.py",
+    "sha256": "42f3eed61ced2838f74eb4a743ab9c7ced99e7811ae1881eebee1d28c9136c3b"
+  },
+  {
+    "file": "scripts/detection/external_test.py",
+    "sha256": "47e31a00ccc2c2dab9e52029e1380591ab04b7d7f301ffb0ac86286237f0d0a2"
+  },
+  {
+    "file": "scripts/detection/frozen_test.py",
+    "sha256": "0b0441a2be3292a0b54e824897ba03d35048c8c21321b3d9e665ea1d82b1f107"
+  },
+  {
+    "file": "scripts/detection/image_cnn.py",
+    "sha256": "df2b3e84fd82458f3abeabedb0dfce34deacc35a5b532986dc14bdbe5f10a4f0"
+  },
+  {
+    "file": "scripts/detection/multiseed_crop.py",
+    "sha256": "1cd2007cc1c144176540988bbd3a12bcd77fc344d1ff3056518cf0978bbf2814"
+  },
+  {
+    "file": "scripts/detection/nonlinear_ml.py",
+    "sha256": "1e449bf1984b58a03af5ad3624ab4a88cd5759ccf75dfbe78f791ea8c8ecf802"
+  },
+  {
+    "file": "scripts/detection/ridge_features.py",
+    "sha256": "3a398824087b2c484913496b85d8737b6ea3a712748db86245bad7a4c3b9c116"
+  },
+  {
+    "file": "scripts/detection/test_crop.py",
+    "sha256": "68e8ad09513edc64cb2b1bf39a2843a7361a3c5aeb67d385b367d4a2d5dc7ecf"
+  },
+  {
+    "file": "scripts/detection/validation_perturbations.py",
+    "sha256": "48fee1c51b149b186b3ae569d3348ed2d3574b76eba79d2c86defaf373512bc8"
+  },
+  {
+    "file": "scripts/evaluation/external_authentic.py",
+    "sha256": "e413effa299e5f0ea35e625bae6bf95e09e66e892cf6acaa0d247733d04c17b9"
+  },
+  {
+    "file": "scripts/evaluation/external_chimera_test.py",
+    "sha256": "b04b868e36da1e8758105bb2be2a33f3cbf0f84d2bb10a111cdbc1527ba70230"
+  },
+  {
+    "file": "scripts/evaluation/ferrara_inference.py",
+    "sha256": "fb2d5de055fa7ad2d2c4b634cea9ab8f30ae9d8eb0884c486f6f8caf047ae080"
+  },
+  {
+    "file": "scripts/evaluation/ferrara_network_fusion.py",
+    "sha256": "308aa3a74446b17a42d48f63d5f7f088acc18077c90247b97091b272a3bce80f"
+  },
+  {
+    "file": "scripts/evaluation/ferrara_network_verification.py",
+    "sha256": "da60203c44a031b6eb9e3b209a45d196a986fe2c86af3e52717b3d99cc284c64"
+  },
+  {
+    "file": "scripts/evaluation/geometry_paths.py",
+    "sha256": "a2b6e6b02abcd15dd205d4efedd96f82c6f1d7f855e966ee811134316189a50b"
+  },
+  {
+    "file": "scripts/evaluation/mcc_matching.py",
+    "sha256": "31ca1eee778672536d68994f19989d5e620db1386e77765a58a5d4c28b5bdbec"
+  },
+  {
+    "file": "scripts/evaluation/offgrid_pilot.py",
+    "sha256": "cea237dcbd9d54742e28ef346abf76460f6a7eb15804c7f64c32b5ace12b492c"
+  },
+  {
+    "file": "scripts/evaluation/pair_scoring.py",
+    "sha256": "3e9721e11016d31087735d04f8fde6e7165b306691e61151592622da6adc1ad8"
+  },
+  {
+    "file": "scripts/evaluation/verification_metrics.py",
+    "sha256": "910d505caa4ce824e98364820520e773e1e353716a9da0975f2b63a79ef8af89"
+  },
+  {
+    "file": "scripts/evaluation/verification_support.py",
+    "sha256": "1c8fb7cf8ce0cf9ceebf577203f6446ce25a3fa7dd044bb487d302789871a9af"
+  },
+  {
+    "file": "scripts/fusion/rank_fusion.py",
+    "sha256": "0157cbc2ef45a72c61d85d0283135b28a29645fb2237853088f4d896fd54779a"
+  },
+  {
+    "file": "scripts/generation/ferrara_image_v2.py",
+    "sha256": "2a59294d8d4f401e44eb3c67b441ff5b6c0c2ed3eaaa4d59e1001e824543d8cc"
+  },
+  {
+    "file": "scripts/generation/ferrara_primitives.py",
+    "sha256": "5b6e1c35ef043d110453c23391984ede8a5890d20b81ca0b41f029b0f4435d9c"
+  },
+  {
+    "file": "scripts/generation/fingerprint_preprocessing.py",
+    "sha256": "22e234f4a08bf6cd9c27abb7e22ac80dea3c2fceaa2831deda23bab2c59de28b"
+  },
+  {
+    "file": "scripts/generation/generate_external_ferrara.py",
+    "sha256": "ee3fc625274613283bec73eb92defe5a7ef9bfba35564b35708fcd2490a7b2c4"
+  },
+  {
+    "file": "scripts/generation/generate_ferrara_train_validation.py",
+    "sha256": "8e9b2ab9e325a3035a41ced37667c85c93a428505b98373d3fded133a1cbfe3b"
+  },
+  {
+    "file": "scripts/generation/regional_hypotheses.py",
+    "sha256": "7c3de891e2ef1d1e277c17893f794bbea598167d610bbcdade4196e1cd479127"
+  },
+  {
+    "file": "scripts/networks/continue_ferrara_training.py",
+    "sha256": "d202a0f6af190408cbda7992788eb1ed7863171c190fd4544efbd68e2bb0405b"
+  },
+  {
+    "file": "scripts/networks/dual_donor_model.py",
+    "sha256": "1f29e7ebe90899a56cc10a40c026846fd1744018da171824450077fdade0c554"
+  },
+  {
+    "file": "scripts/networks/dual_overlap.py",
+    "sha256": "e923c6ba144ffca016f98a5482a933bd18367d75e93ccfc88e6dc8282f4fbe17"
+  },
+  {
+    "file": "scripts/networks/ferrara_overlap_ablation.py",
+    "sha256": "758e63f384aebc6535f591672b5c7795f7c3ee1e36f3f6a110e0acd02c48952b"
+  },
+  {
+    "file": "scripts/networks/ferrara_training_v2.py",
+    "sha256": "70582bd5f3dc150d8ace0ada0bd7aac460ca7ace29410361f13561b10d8526ae"
+  },
+  {
+    "file": "scripts/networks/gallery_preprocessing.py",
+    "sha256": "73006bd42ccafadefa8a18ea12bd19d9f76d268d3ea9c30aa42a52a3588ac121"
+  },
+  {
+    "file": "scripts/networks/identifier_factory.py",
+    "sha256": "5dd49296eee65d4691181a2209d4b2cf1352a1bf935a5f96d83d09bdfae801cd"
+  },
+  {
+    "file": "scripts/networks/multiseed_overlap_ablation.py",
+    "sha256": "2a8ec3cd1c4f20d3be5909de56537da50e9cad45c889f3decccc17a26abccc37"
+  },
+  {
+    "file": "scripts/networks/resnet_factory.py",
+    "sha256": "125efa0e12e50158ed69e4a050a045e2abf2a0d862532367fec0b5fa57ea2e93"
+  },
+  {
+    "file": "scripts/networks/training_support.py",
+    "sha256": "513ec80d5deab7c812219d363ff1c74fa1e7f2d455257751dafd844470c36739"
+  },
+  {
+    "file": "scripts/open_set/ferrara_test.py",
+    "sha256": "bb39e4a137facfda9fed7cecc90fa9cbc7e2ac14defdb1a83688410af6b45e1e"
+  },
+  {
+    "file": "scripts/open_set/ferrara_validation.py",
+    "sha256": "70701514f9dcfdd6afeeb48ba1be5c2ab653c4b1ca180006a65b315a778f549f"
+  },
+  {
+    "file": "scripts/open_set/frozen_external.py",
+    "sha256": "b5bb7f7a8ad7809f4bdd519706d93ad026853c75cc829a43e03a91f9b5f556eb"
+  },
+  {
+    "file": "scripts/open_set/pretrained_test.py",
+    "sha256": "78cf49c44f8774945fcab38475d8de2ff22a603a248cafd4db3415b20afefd34"
+  },
+  {
+    "file": "scripts/open_set/pretrained_validation.py",
+    "sha256": "4de89c58da30de75f0ce40070e7d71239b5eeaaa88e1efec5c26d6c9eb754d96"
+  },
+  {
+    "file": "scripts/open_set/targeted_rejection_test.py",
+    "sha256": "db942f402edb9f3d1829c37dd0866a40e21f6b1c1cdaf52929478c2823454cdb"
+  },
+  {
+    "file": "scripts/open_set/targeted_rejection_validation.py",
+    "sha256": "7ec2c8cb5e59c210fe80a47002a490b34343d3e9e8ad30b2f2d11804303f42fd"
+  },
+  {
+    "file": "scripts/pretrained/afr_validation.py",
+    "sha256": "97521cd50f8a60a7cc53847750ad097180b94041981b804c949567c5c1cb3344"
+  },
+  {
+    "file": "scripts/pretrained/fusion_validation.py",
+    "sha256": "f4d075e82aee06855beb1280627ffda695451c7b9a0d0db80700d009832b7772"
+  },
+  {
+    "file": "scripts/pretrained/selected_test.py",
+    "sha256": "b389d8346399aaec410d90712547b5f3221eef270a8adfaf578f756826e34c20"
+  },
+  {
+    "file": "scripts/pretrained/validation.py",
+    "sha256": "e439f14b81d51127f0e7acf7a9b90e41c68aba602ae1e254e8ed7e33855e44eb"
+  },
+  {
+    "file": "scripts/pretrained/verification.py",
+    "sha256": "763d03297150d9e2316a99a6a48a353483d31313024cfa8e2cb987c89ae1e20d"
+  },
+  {
+    "file": "scripts/protocol/finger_protocol.py",
+    "sha256": "16b6d3d2be4f89cd5b63e615b626c5bb6102cbc11c4eca768c65dd49f11e0d9c"
+  },
+  {
+    "file": "scripts/verification/mcc.py",
+    "sha256": "da4a154b3652b0866fffc0d75523482b4717bbcac2918f0e14dc1dccbdeb4c59"
+  },
+  {
+    "file": "src/chimera_lab/__init__.py",
+    "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
+  },
+  {
+    "file": "tests/test_core.py",
+    "sha256": "0ad5f7e00773b481a38a6885fa90a8c69088128db86aa170854f4efb790900aa"
+  },
+  {
+    "file": "tests/test_paths.py",
+    "sha256": "f52f6cd96790663df98c5c7661bef99602a2ced6d008c57bf5956fb1cf7d5605"
+  },
+  {
+    "file": "tools/_bootstrap.py",
+    "sha256": "9ef605184cecad6f12a27c521bb0bac6fb046cf8e3128109ea5826e7bfdf0e18"
+  },
+  {
+    "file": "tools/audit_public.py",
+    "sha256": "40e3d3c10f21642e1daa96bb5edec0e32e00847f845024f9f1c13d8c48034284"
+  },
+  {
+    "file": "tools/check_imports.py",
+    "sha256": "fbb8b5d71748e68bb01f380f717d1306037a6420593631294b25e89ccab91259"
+  },
+  {
+    "file": "tools/check_models.py",
+    "sha256": "b2e7efc39df4a4e985e5277a5f6fc487a7d4095f1a29a7b7e1aa0f58d071f1cf"
+  },
+  {
+    "file": "tools/doctor.py",
+    "sha256": "cf8c84ced12dd8492cb203c2177dd8d6551a748135917564b6a71f2bca80082f"
+  },
+  {
+    "file": "tools/generate.py",
+    "sha256": "f929d0304bac8fb6506db915af8087f51d796871433d47c4ec9bb5e7d7e95d97"
+  },
+  {
+    "file": "tools/import_private_assets.py",
+    "sha256": "7223e1a0992365e0b30e9eb03793dbb7d23d2d9cd9bf7a568b8206e3e3825db2"
+  },
+  {
+    "file": "tools/launch_demo.py",
+    "sha256": "7b61da12ae3a82d4f701004de9f1784f4a880dc272626fd08164c12014edf2bd"
+  },
+  {
+    "file": "tools/prepare_inputs.py",
+    "sha256": "e9e4251fcf40ef8ff8a8649abea519c0f49dd80985f7a6022818cc492fb7dbd0"
+  },
+  {
+    "file": "tools/run_stage.py",
+    "sha256": "3375294f19ce5d2cc3c9cf29134a2e9ad7d4126af6c7b2a91670a01698cd22ed"
+  },
+  {
+    "file": "tools/score_geometry.py",
+    "sha256": "8a5671c621d56d9be7c8aa935186f758a0a5e3b3505df0461141b8ad7e22e3a6"
+  }
+]

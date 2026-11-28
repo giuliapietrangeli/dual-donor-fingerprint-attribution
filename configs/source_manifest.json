@@ -1,0 +1,415 @@
+[
+  {
+    "file": "scripts/analysis/ferrara_attention.py",
+    "role": "maintained_stage",
+    "release_sha256": "eba1419980a663eeebf8a910c4f9c4594188964900e81e4d61f8e6d9221cd586",
+    "source_sha256": "3c8d9a1371e759fa0afc7657f114b22159b4a5f05021fa180aa3aba2f58976e3",
+    "original_file": "scripts/analisi/attenzioni_ferrara.py"
+  },
+  {
+    "file": "scripts/analysis/detector_leakage_audit.py",
+    "role": "maintained_stage",
+    "release_sha256": "4b8af06f4a75e4eadfcde3b0043188ad44b0e895d97d05dc28fd6ea92540e993",
+    "source_sha256": "68c29365039f88449c78fd52274b2d0cca5b6b21ff806f38e68b312284d7ec09",
+    "original_file": "scripts/analisi/audit_leakage_rilevatore.py"
+  },
+  {
+    "file": "scripts/analysis/external_detector_diagnostics.py",
+    "role": "maintained_stage",
+    "release_sha256": "8fde488bfa2ea79bc1c67bdbf510db1d91e950250f128fc6977c164814e88752",
+    "source_sha256": "4b66d28ba525b57600f90c5a98965d0088b5cb4f4bcf1fa272747e1ded7ddae6",
+    "original_file": "scripts/analisi/diagnosi_rilevatore_esterno.py"
+  },
+  {
+    "file": "scripts/analysis/ferrara_statistics.py",
+    "role": "maintained_stage",
+    "release_sha256": "ee22cbe68761db07c9f2f2bba0a81c7ecbead89bc90204ad68fc5e108add24d8",
+    "source_sha256": "cf01d3e9b004c0f3c2eb0c20d02beb0143b03f1c48e9a91d5fe18cb4a455fda8",
+    "original_file": "scripts/analisi/statistica_ferrara.py"
+  },
+  {
+    "file": "scripts/generation/ferrara_image_v2.py",
+    "role": "maintained_stage",
+    "release_sha256": "2a59294d8d4f401e44eb3c67b441ff5b6c0c2ed3eaaa4d59e1001e824543d8cc",
+    "source_sha256": "73326cfa24583f8c3ebd78a322b0c7b3f92178d61d1f0f715e5168b55e9e802e",
+    "original_file": "scripts/chimere/ferrara_image_v2.py"
+  },
+  {
+    "file": "scripts/generation/fingerprint_preprocessing.py",
+    "role": "shared_dependency",
+    "release_sha256": "22e234f4a08bf6cd9c27abb7e22ac80dea3c2fceaa2831deda23bab2c59de28b",
+    "source_sha256": "649504c4fa5ababbffe9d05419261be08ff0724a1199373c4100e38d3e2118e2",
+    "original_file": "scripts/chimere/fusione_orientamenti.py"
+  },
+  {
+    "file": "scripts/generation/generate_external_ferrara.py",
+    "role": "maintained_stage",
+    "release_sha256": "ee3fc625274613283bec73eb92defe5a7ef9bfba35564b35708fcd2490a7b2c4",
+    "source_sha256": "325b9dd918d2e39f31d2d181524c0bdbac57d12d069ebea66082557f3d08a268",
+    "original_file": "scripts/chimere/genera_ferrara_esterne.py"
+  },
+  {
+    "file": "scripts/generation/generate_ferrara_train_validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "8e9b2ab9e325a3035a41ced37667c85c93a428505b98373d3fded133a1cbfe3b",
+    "source_sha256": "9618bbcea8553190113cfb26881eda9b5f124c416f223d09f61f4ee1bdfe96cf",
+    "original_file": "scripts/chimere/genera_ferrara_train_validation.py"
+  },
+  {
+    "file": "scripts/generation/ferrara_primitives.py",
+    "role": "shared_dependency",
+    "release_sha256": "5b6e1c35ef043d110453c23391984ede8a5890d20b81ca0b41f029b0f4435d9c",
+    "source_sha256": "7e5a4aea376fa2d1dcca494c2bd699c555882023eff69017983ddf0a24290821",
+    "original_file": "scripts/chimere/pilota_ferrara.py"
+  },
+  {
+    "file": "scripts/generation/regional_hypotheses.py",
+    "role": "shared_dependency",
+    "release_sha256": "7c3de891e2ef1d1e277c17893f794bbea598167d610bbcdade4196e1cd479127",
+    "source_sha256": "e9a9084a65fbe52424d414b6b6263d0815abeae532a540ffc8fbf6a61a75fdb1",
+    "original_file": "scripts/chimere/regioni_autonome.py"
+  },
+  {
+    "file": "scripts/classical/nbis_support.py",
+    "role": "shared_dependency",
+    "release_sha256": "1375da52ef719bdbdbe59c1719a5462befdb3920e3482c7fae6a4ddd7fdfc6c0",
+    "source_sha256": "a45895ac513cbfe369dfba8c28bd0e251e0338d146d5eefaa0b2580e314458b4",
+    "original_file": "scripts/classico/nbis_support.py"
+  },
+  {
+    "file": "scripts/fusion/rank_fusion.py",
+    "role": "shared_dependency",
+    "release_sha256": "0157cbc2ef45a72c61d85d0283135b28a29645fb2237853088f4d896fd54779a",
+    "source_sha256": "191a620b8d9391dcccfe14e4beb42abb250ad826b18ad5ea1606ab508fe03412",
+    "original_file": "scripts/fusione/fondi_classifiche.py"
+  },
+  {
+    "file": "scripts/open_set/frozen_external.py",
+    "role": "maintained_stage",
+    "release_sha256": "b5bb7f7a8ad7809f4bdd519706d93ad026853c75cc829a43e03a91f9b5f556eb",
+    "source_sha256": "cb5566827760c26da1359b0b96154dcf19d141ba6c9486ff88763048c1a2832c",
+    "original_file": "scripts/open_set/esterne_congelate.py"
+  },
+  {
+    "file": "scripts/open_set/ferrara_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "bb39e4a137facfda9fed7cecc90fa9cbc7e2ac14defdb1a83688410af6b45e1e",
+    "source_sha256": "85894bdffa5a6b13d84209b1d18c46805bc3f038c1a6feaaac5003843d6bbe4e",
+    "original_file": "scripts/open_set/ferrara_test.py"
+  },
+  {
+    "file": "scripts/open_set/ferrara_validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "70701514f9dcfdd6afeeb48ba1be5c2ab653c4b1ca180006a65b315a778f549f",
+    "source_sha256": "33f52e23bddb78feb2c1061591c668c988dd507f889a53030fe7cb3ceabcabeb",
+    "original_file": "scripts/open_set/ferrara_validation.py"
+  },
+  {
+    "file": "scripts/open_set/pretrained_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "78cf49c44f8774945fcab38475d8de2ff22a603a248cafd4db3415b20afefd34",
+    "source_sha256": "ddd351731a186f6c3843932dfcb716293b18ccc698b6250a23e788a5ede19052",
+    "original_file": "scripts/open_set/preaddestrati_test.py"
+  },
+  {
+    "file": "scripts/open_set/pretrained_validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "4de89c58da30de75f0ce40070e7d71239b5eeaaa88e1efec5c26d6c9eb754d96",
+    "source_sha256": "56c5aa7333f41295b3861c9a104a4befe58d43df21c58d44e4e1fe0f3e93649f",
+    "original_file": "scripts/open_set/preaddestrati_validation.py"
+  },
+  {
+    "file": "scripts/open_set/targeted_rejection_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "db942f402edb9f3d1829c37dd0866a40e21f6b1c1cdaf52929478c2823454cdb",
+    "source_sha256": "0d12c604243abeb2b83efa1621d5b50150fb01ab675130597af94e9669d97e53",
+    "original_file": "scripts/open_set/rifiuto_mirato_test.py"
+  },
+  {
+    "file": "scripts/open_set/targeted_rejection_validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "7ec2c8cb5e59c210fe80a47002a490b34343d3e9e8ad30b2f2d11804303f42fd",
+    "source_sha256": "b633dd811d4b120a32df4b5cfc6000f77e9db93f3fa9d6c1201c3c97becd4f7a",
+    "original_file": "scripts/open_set/rifiuto_mirato_validation.py"
+  },
+  {
+    "file": "scripts/pretrained/afr_validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "97521cd50f8a60a7cc53847750ad097180b94041981b804c949567c5c1cb3344",
+    "source_sha256": "07619acceba3395dfb9fba3b14f9299846851b197e6038aa6ac2c5c2a21f2e22",
+    "original_file": "scripts/preaddestrati/afr_validation.py"
+  },
+  {
+    "file": "scripts/pretrained/fusion_validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "f4d075e82aee06855beb1280627ffda695451c7b9a0d0db80700d009832b7772",
+    "source_sha256": "e8e169f15258fbdf4d8af3497fb95d076764286fb0020eedbf05e03fafb17c35",
+    "original_file": "scripts/preaddestrati/fusioni_validation.py"
+  },
+  {
+    "file": "scripts/pretrained/selected_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "b389d8346399aaec410d90712547b5f3221eef270a8adfaf578f756826e34c20",
+    "source_sha256": "c2820962f2a742fcd5918c10976aac721a134ac416329c5e7ed4a215e062ef42",
+    "original_file": "scripts/preaddestrati/test_selezionati.py"
+  },
+  {
+    "file": "scripts/pretrained/validation.py",
+    "role": "maintained_stage",
+    "release_sha256": "e439f14b81d51127f0e7acf7a9b90e41c68aba602ae1e254e8ed7e33855e44eb",
+    "source_sha256": "c5a411b906729088584c28c48cd0c6095c62babfb12b3375c8e3984a203ef460",
+    "original_file": "scripts/preaddestrati/validation.py"
+  },
+  {
+    "file": "scripts/pretrained/verification.py",
+    "role": "maintained_stage",
+    "release_sha256": "763d03297150d9e2316a99a6a48a353483d31313024cfa8e2cb987c89ae1e20d",
+    "source_sha256": "8a1effe45bc6493731d2c434f3f22cbe063484c6a148e9497365c6acd4762708",
+    "original_file": "scripts/preaddestrati/verifiche.py"
+  },
+  {
+    "file": "scripts/protocol/finger_protocol.py",
+    "role": "maintained_stage",
+    "release_sha256": "16b6d3d2be4f89cd5b63e615b626c5bb6102cbc11c4eca768c65dd49f11e0d9c",
+    "source_sha256": "16b6d3d2be4f89cd5b63e615b626c5bb6102cbc11c4eca768c65dd49f11e0d9c",
+    "original_file": "scripts/protocollo/protocollo_a.py"
+  },
+  {
+    "file": "scripts/networks/ferrara_overlap_ablation.py",
+    "role": "maintained_stage",
+    "release_sha256": "758e63f384aebc6535f591672b5c7795f7c3ee1e36f3f6a110e0acd02c48952b",
+    "source_sha256": "a8374b46faad3f87a0947cf604b26923a10e665a7ef103c3db4e260c5fa126d0",
+    "original_file": "scripts/reti/ablation_overlap_ferrara.py"
+  },
+  {
+    "file": "scripts/networks/multiseed_overlap_ablation.py",
+    "role": "maintained_stage",
+    "release_sha256": "2a8ec3cd1c4f20d3be5909de56537da50e9cad45c889f3decccc17a26abccc37",
+    "source_sha256": "68c843bf6a76db1010e8c2e5a99ed8b9681ef0131484f13db16f03e4691063a5",
+    "original_file": "scripts/reti/ablation_overlap_multiseed.py"
+  },
+  {
+    "file": "scripts/networks/gallery_preprocessing.py",
+    "role": "shared_dependency",
+    "release_sha256": "73006bd42ccafadefa8a18ea12bd19d9f76d268d3ea9c30aa42a52a3588ac121",
+    "source_sha256": "f95add3744e1dc6ab8c99667c5553ba47b44d9b80a863ae51b4c222d6424c676",
+    "original_file": "scripts/reti/benchmark_esteso.py"
+  },
+  {
+    "file": "scripts/networks/identifier_factory.py",
+    "role": "shared_dependency",
+    "release_sha256": "5dd49296eee65d4691181a2209d4b2cf1352a1bf935a5f96d83d09bdfae801cd",
+    "source_sha256": "3f5af3a25b3680f502a6d2cc490405a6b6d2d49f98ea79449f7dd3fd70e976cc",
+    "original_file": "scripts/reti/confronto_closed.py"
+  },
+  {
+    "file": "scripts/networks/dual_donor_model.py",
+    "role": "shared_dependency",
+    "release_sha256": "1f29e7ebe90899a56cc10a40c026846fd1744018da171824450077fdade0c554",
+    "source_sha256": "70b26fed8167b89cd336e3e0d8d3b0882a779dba8cdeec78f80d24a54824596f",
+    "original_file": "scripts/reti/duale_chimere.py"
+  },
+  {
+    "file": "scripts/networks/dual_overlap.py",
+    "role": "shared_dependency",
+    "release_sha256": "e923c6ba144ffca016f98a5482a933bd18367d75e93ccfc88e6dc8282f4fbe17",
+    "source_sha256": "034467b85fc74805e04183fc450b736e448434649fd4468a457ca6dbefd0e21d",
+    "original_file": "scripts/reti/duale_overlap.py"
+  },
+  {
+    "file": "scripts/networks/resnet_factory.py",
+    "role": "shared_dependency",
+    "release_sha256": "125efa0e12e50158ed69e4a050a045e2abf2a0d862532367fec0b5fa57ea2e93",
+    "source_sha256": "ae346647f4ea9cf0d6af1d677647eff280a73cb404ae6fb2580a6c76203a7705",
+    "original_file": "scripts/reti/pilota_r18.py"
+  },
+  {
+    "file": "scripts/networks/continue_ferrara_training.py",
+    "role": "maintained_stage",
+    "release_sha256": "d202a0f6af190408cbda7992788eb1ed7863171c190fd4544efbd68e2bb0405b",
+    "source_sha256": "abf9847201613991bb18aec5a6b42a217a93f611d72ac806e6b2fa463ec36793",
+    "original_file": "scripts/reti/prosegui_ferrara_notte.py"
+  },
+  {
+    "file": "scripts/networks/ferrara_training_v2.py",
+    "role": "maintained_stage",
+    "release_sha256": "70582bd5f3dc150d8ace0ada0bd7aac460ca7ace29410361f13561b10d8526ae",
+    "source_sha256": "eeb9d421de469f9481fb54af06c7fca4963286fe2339fc2c76ff142905ff4d56",
+    "original_file": "scripts/reti/training_ferrara_v2.py"
+  },
+  {
+    "file": "scripts/networks/training_support.py",
+    "role": "shared_dependency",
+    "release_sha256": "513ec80d5deab7c812219d363ff1c74fa1e7f2d455257751dafd844470c36739",
+    "source_sha256": "6e656d35e6e612f6a63fd11710c729a23b2b222a066abd3ff80d312934e2badd",
+    "original_file": "scripts/reti/training_v2.py"
+  },
+  {
+    "file": "scripts/detection/baseline_ml.py",
+    "role": "maintained_stage",
+    "release_sha256": "6a0c913bb1dde654c699f95b465a5e218e877080903d406be1ae9c1ba95343ad",
+    "source_sha256": "4fd500a194f956cb84ae682b6013d3fd9013a4bc39a04b58bea4b0e6dfcd76af",
+    "original_file": "scripts/rilevatore/baseline_ml.py"
+  },
+  {
+    "file": "scripts/detection/ridge_features.py",
+    "role": "maintained_stage",
+    "release_sha256": "3a398824087b2c484913496b85d8737b6ea3a712748db86245bad7a4c3b9c116",
+    "source_sha256": "596436cd2f8db58a50e63d7ac3bad3899af012bf6bae09e177b1ac3b7df3f27c",
+    "original_file": "scripts/rilevatore/caratteristiche_creste.py"
+  },
+  {
+    "file": "scripts/detection/image_cnn.py",
+    "role": "maintained_stage",
+    "release_sha256": "df2b3e84fd82458f3abeabedb0dfce34deacc35a5b532986dc14bdbe5f10a4f0",
+    "source_sha256": "063e1797ff6e57724ff5fd8866592f3834e333fa1b5bbc662c62b08fc5bf6657",
+    "original_file": "scripts/rilevatore/cnn_immagini.py"
+  },
+  {
+    "file": "scripts/detection/crop_comparison.py",
+    "role": "maintained_stage",
+    "release_sha256": "9f5d05413a8dfe3fdf66f7268a0b859efe793d753bd3437088efb1e5d1cd76ba",
+    "source_sha256": "d3b894448d9844c94abd9b35fef9e59d974a687cb3b619c14113343ccd75bcfb",
+    "original_file": "scripts/rilevatore/confronto_crop.py"
+  },
+  {
+    "file": "scripts/detection/external_crop_roc_comparison.py",
+    "role": "maintained_stage",
+    "release_sha256": "6bb40c7505ea8fefc6517d96ea2d72b4c6ff45fdc1d1fdcf5a29cfe0a2474561",
+    "source_sha256": "591174aa5a28f7c6b384fadfae5f7fc3990be2e17ab9fb99633f2050262c694d",
+    "original_file": "scripts/rilevatore/confronto_roc_esterno_crop.py"
+  },
+  {
+    "file": "scripts/detection/multiseed_crop.py",
+    "role": "maintained_stage",
+    "release_sha256": "1cd2007cc1c144176540988bbd3a12bcd77fc344d1ff3056518cf0978bbf2814",
+    "source_sha256": "ec526927242e9d732c0cf9578650c646b461a312189342213c659a4709bd3a40",
+    "original_file": "scripts/rilevatore/crop_multiseed.py"
+  },
+  {
+    "file": "scripts/detection/nonlinear_ml.py",
+    "role": "maintained_stage",
+    "release_sha256": "1e449bf1984b58a03af5ad3624ab4a88cd5759ccf75dfbe78f791ea8c8ecf802",
+    "source_sha256": "737f526f057e95e27e46e8df5199f9d8d4b85ccd1943382b7bac583f0e9d9ece",
+    "original_file": "scripts/rilevatore/nonlineare_ml.py"
+  },
+  {
+    "file": "scripts/detection/validation_perturbations.py",
+    "role": "maintained_stage",
+    "release_sha256": "48fee1c51b149b186b3ae569d3348ed2d3574b76eba79d2c86defaf373512bc8",
+    "source_sha256": "6617fbcae063cf47f07cb517a1494313dfcb9d2a423e79faaf75e2415ca584ef",
+    "original_file": "scripts/rilevatore/perturbazioni_validation.py"
+  },
+  {
+    "file": "scripts/detection/frozen_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "0b0441a2be3292a0b54e824897ba03d35048c8c21321b3d9e665ea1d82b1f107",
+    "source_sha256": "8869225c44f7c4a970f7a75799eaf3324d3048ab24fe7727957e37735e83c5d6",
+    "original_file": "scripts/rilevatore/test_congelato.py"
+  },
+  {
+    "file": "scripts/detection/test_crop.py",
+    "role": "maintained_stage",
+    "release_sha256": "68e8ad09513edc64cb2b1bf39a2843a7361a3c5aeb67d385b367d4a2d5dc7ecf",
+    "source_sha256": "309d9c800393a2b24784e9dede4c0ae25ece9cfbe4c401164d0ad87d14d79f89",
+    "original_file": "scripts/rilevatore/test_crop.py"
+  },
+  {
+    "file": "scripts/detection/external_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "47e31a00ccc2c2dab9e52029e1380591ab04b7d7f301ffb0ac86286237f0d0a2",
+    "source_sha256": "1e91ae32254f1bec04654368c7d924f2b42468d4a66f2212e255c17e6698fc1c",
+    "original_file": "scripts/rilevatore/test_esterno.py"
+  },
+  {
+    "file": "scripts/detection/external_crop_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "42f3eed61ced2838f74eb4a743ab9c7ced99e7811ae1881eebee1d28c9136c3b",
+    "source_sha256": "c7ea0e0ec377a54296cb67f309f0d8d62eba6bc08d113d660612a2752999bbaf",
+    "original_file": "scripts/rilevatore/test_esterno_crop.py"
+  },
+  {
+    "file": "scripts/evaluation/external_authentic.py",
+    "role": "maintained_stage",
+    "release_sha256": "e413effa299e5f0ea35e625bae6bf95e09e66e892cf6acaa0d247733d04c17b9",
+    "source_sha256": "bf04359f68d4d501f382818a865535718f92e8d926e3e8d012b10edacf3d3c48",
+    "original_file": "scripts/valutazione/autentiche_esterne.py"
+  },
+  {
+    "file": "scripts/evaluation/mcc_matching.py",
+    "role": "maintained_stage",
+    "release_sha256": "31ca1eee778672536d68994f19989d5e620db1386e77765a58a5d4c28b5bdbec",
+    "source_sha256": "dd0380b7fe106967ea96a765a76e15aeb98c6a6cefc079bb84672c77f2460dd4",
+    "original_file": "scripts/valutazione/confronto_mcc.py"
+  },
+  {
+    "file": "scripts/evaluation/ferrara_network_fusion.py",
+    "role": "maintained_stage",
+    "release_sha256": "308aa3a74446b17a42d48f63d5f7f088acc18077c90247b97091b272a3bce80f",
+    "source_sha256": "c124770af2507925f2495e98672513034e1b81ae31114079544ae3e4debff182",
+    "original_file": "scripts/valutazione/fusioni_ferrara_reti_nuove.py"
+  },
+  {
+    "file": "scripts/evaluation/offgrid_pilot.py",
+    "role": "maintained_stage",
+    "release_sha256": "cea237dcbd9d54742e28ef346abf76460f6a7eb15804c7f64c32b5ace12b492c",
+    "source_sha256": "6da3fcb507aa1b9e12e1836efc2eff776b2e0e06693aa07c3babea71b942711a",
+    "original_file": "scripts/valutazione/pilota_offgrid.py"
+  },
+  {
+    "file": "scripts/evaluation/pair_scoring.py",
+    "role": "shared_dependency",
+    "release_sha256": "3e9721e11016d31087735d04f8fde6e7165b306691e61151592622da6adc1ad8",
+    "source_sha256": "dc1bee23c597ea95f487663bd68e2271b702c35d4879fb5190ae7513f130446f",
+    "original_file": "scripts/valutazione/secondo_parere_mcc.py"
+  },
+  {
+    "file": "scripts/evaluation/external_chimera_test.py",
+    "role": "maintained_stage",
+    "release_sha256": "b04b868e36da1e8758105bb2be2a33f3cbf0f84d2bb10a111cdbc1527ba70230",
+    "source_sha256": "a2604a4ce9b82aae70897d076d424937330059882aef0f685b01e84ad4c0caf8",
+    "original_file": "scripts/valutazione/test_chimere_esterne.py"
+  },
+  {
+    "file": "scripts/evaluation/ferrara_inference.py",
+    "role": "maintained_stage",
+    "release_sha256": "fb2d5de055fa7ad2d2c4b634cea9ab8f30ae9d8eb0884c486f6f8caf047ae080",
+    "source_sha256": "59bcda1ad42ea29f5a800397b176169eca87da6ac23c5884a1258461cdb9da0a",
+    "original_file": "scripts/valutazione/trasferimento_ferrara.py"
+  },
+  {
+    "file": "scripts/evaluation/geometry_paths.py",
+    "role": "shared_dependency",
+    "release_sha256": "a2b6e6b02abcd15dd205d4efedd96f82c6f1d7f855e966ee811134316189a50b",
+    "source_sha256": "8a86ae3a287a43f182cbb00b6669e4c4d96171fc0d42b35bf56c8cc497110667",
+    "original_file": "scripts/valutazione/valuta_test_finale.py"
+  },
+  {
+    "file": "scripts/evaluation/verification_metrics.py",
+    "role": "shared_dependency",
+    "release_sha256": "910d505caa4ce824e98364820520e773e1e353716a9da0975f2b63a79ef8af89",
+    "origin": "Extracted verification formulas from scripts/verifica_coppie/{verifica,benchmark_completo}.py and scripts/verifica_1a1/benchmark_completo.py",
+    "original_file": "scripts/valutazione/verification_metrics.py"
+  },
+  {
+    "file": "scripts/evaluation/verification_support.py",
+    "role": "shared_dependency",
+    "release_sha256": "1c8fb7cf8ce0cf9ceebf577203f6446ce25a3fa7dd044bb487d302789871a9af",
+    "source_sha256": "ffeefaf15e5b6fcf46c223ae7b23b65d698896c40ead1d34aa4a7440cb9e4629",
+    "original_file": "scripts/valutazione/verifiche_ferrara.py"
+  },
+  {
+    "file": "scripts/evaluation/ferrara_network_verification.py",
+    "role": "maintained_stage",
+    "release_sha256": "da60203c44a031b6eb9e3b209a45d196a986fe2c86af3e52717b3d99cc284c64",
+    "source_sha256": "256a5653ab87ee1d06767fad321ca4464a59979a797ea746a732250a4aa9ebea",
+    "original_file": "scripts/valutazione/verifiche_ferrara_reti_nuove.py"
+  },
+  {
+    "file": "scripts/verification/mcc.py",
+    "role": "shared_dependency",
+    "release_sha256": "da4a154b3652b0866fffc0d75523482b4717bbcac2918f0e14dc1dccbdeb4c59",
+    "source_sha256": "90fe8f1e6e24a15a5e7430c740864d1d99dc03282bbdaa4faf343fe31dad900b",
+    "original_file": "scripts/verifica_1a1/mcc.py"
+  }
+]

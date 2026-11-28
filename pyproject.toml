@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dual-donor-fingerprint-attribution"
+version = "0.1.0"
+description = "Geometric-neural fusion for chimeric fingerprint recognition and detection"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Giulia Pietrangeli"}]
+dependencies = ["numpy>=1.26,<3", "opencv-python>=4.8,<5", "Pillow>=10", "scipy>=1.11", "scikit-learn>=1.4", "matplotlib>=3.8", "torch>=2.2", "torchvision>=0.17", "PyYAML>=6"]
+
+[project.optional-dependencies]
+pretrained = ["einops>=0.8", "timm>=0.9", "kornia>=0.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,23 @@
+{
+  "primary": "exact unordered donor pair correct / ALL planned fusion attempts; generation failures remain in denominator",
+  "outcomes": [
+    "correct_pair",
+    "wrong_pair",
+    "no_answer",
+    "generation_failure"
+  ],
+  "tie_policy": "Different identity pairs tied at maximum abstain; alternative cuts/side assignments for same unordered pair are not an identity tie. Numerical tolerance fixed in each declared scoring implementation before final evaluation.",
+  "required": [
+    "counts and fractions of all outcomes",
+    "coverage=(correct+wrong)/planned",
+    "wrong among answered=wrong/(correct+wrong),undefined when unanswered",
+    "at least one true donor among selected pair / planned",
+    "paired recovered/lost IDs on same plan",
+    "whole/partial controls and point counts",
+    "time and number of native comparisons"
+  ],
+  "operating_point": "choose only on validation after agreeing acceptable error/coverage objective; freeze before test; never reuse native NBIS40 as a neural similarity threshold",
+  "operating_point_status": "numerical error budget and learned-score threshold not yet chosen; no model or checkpoint selection authorized in step1",
+  "uncertainty": "dependent donor/photo combinations,not independent persons; do not compute naive binomial CI across all generated fusions; appropriate grouped uncertainty design to be frozen before final evaluation",
+  "candidate_pool": "compare methods within same split and gallery;20-finger validation/test cannot be read as directly comparable percentages to10-finger B"
+}

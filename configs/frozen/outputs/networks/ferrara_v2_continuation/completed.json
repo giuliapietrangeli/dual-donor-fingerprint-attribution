@@ -1,0 +1,22 @@
+{
+  "DualeOverlap": {
+    "step": 17000,
+    "best": 480,
+    "best_step": 12000,
+    "bad_checks": 5,
+    "stopped": true,
+    "stop_reason": "early_stopping",
+    "continuation_hash": "0af4f37343c284ee6b9121b9ce96ac7f208e1561b58a90ebb64152cb1a27ccf8",
+    "best_validation_folder": "outputs/reti/ferrara_v2_notte/DualeOverlap/check_12000"
+  },
+  "Frammenti": {
+    "step": 22000,
+    "best": 437,
+    "best_step": 17000,
+    "bad_checks": 5,
+    "stopped": true,
+    "stop_reason": "early_stopping",
+    "continuation_hash": "0af4f37343c284ee6b9121b9ce96ac7f208e1561b58a90ebb64152cb1a27ccf8",
+    "best_validation_folder": "outputs/reti/ferrara_v2_notte/Frammenti/check_17000"
+  }
+}

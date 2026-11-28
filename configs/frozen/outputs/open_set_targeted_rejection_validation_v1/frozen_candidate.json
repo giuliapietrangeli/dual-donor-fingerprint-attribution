@@ -1,0 +1,40 @@
+{
+  "status": "validation-only candidate, test not executed",
+  "method": "MCC regionale + DualeOverlap",
+  "ranking_config": {
+    "family": "Z-score",
+    "geometry_weight": 0.4,
+    "rejection": "raw_geometry",
+    "rejection_geometry_weight": null
+  },
+  "rejection": "raw MCC regional support times max((candidate-best competitor on same maximizing region)/(candidate+best competitor),0)",
+  "selected_rule": "gap_soft",
+  "calibration_cap": 0.03,
+  "threshold_calibrated_on_full_validation": 0.012099083841502545,
+  "selection_basis": "source-group crossfitted validation, OOF FPIR<=3% and exact-two>=60%; maximum exact-one+exact-two",
+  "validation_oof": {
+    "0": {
+      "queries": 227,
+      "exact": 221,
+      "any_wrong_id": 6,
+      "known_donors_recovered": 0,
+      "all_rejected": 221
+    },
+    "1": {
+      "queries": 2428,
+      "exact": 2081,
+      "any_wrong_id": 77,
+      "known_donors_recovered": 2151,
+      "all_rejected": 270
+    },
+    "2": {
+      "queries": 4550,
+      "exact": 3571,
+      "any_wrong_id": 8,
+      "known_donors_recovered": 8069,
+      "all_rejected": 52
+    }
+  },
+  "caution": "Only 227 correlated zero-known query-turns; 6 vs 7 false acceptances. Existing ranking configs selected on full validation; not independent evaluation.",
+  "protocol_sha256": "bcbf1e5087960b23388799bc6bf9733ec066632e1ae8b779c8c5339c495eca84"
+}

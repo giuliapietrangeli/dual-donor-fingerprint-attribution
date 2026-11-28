@@ -1,0 +1,19 @@
+{
+  "language": "English",
+  "scope": [
+    "README and documentation",
+    "Technical report and complete aggregate-table appendix",
+    "Code docstrings and explanatory text",
+    "Terminal output and errors",
+    "Generated-report text and plot labels",
+    "English source filenames, folders, imports and runtime paths"
+  ],
+  "preserved": [
+    "function/class/variable names",
+    "JSON/CSV keys and compatibility method labels",
+    "numeric configuration and mathematical formulas"
+  ],
+  "numeric_table_cells_verified_unchanged": 1317,
+  "original_project_edited": false,
+  "no_training": true
+}

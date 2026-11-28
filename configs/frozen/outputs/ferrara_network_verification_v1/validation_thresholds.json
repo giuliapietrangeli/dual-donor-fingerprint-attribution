@@ -1,0 +1,1024 @@
+{
+  "NBIS globale": {
+    "finger": {
+      "0.001": {
+        "threshold": 35.00000000000001,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1481,
+          "both": 356,
+          "exactly_one": 769,
+          "neither": 316,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 28.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1780,
+          "both": 514,
+          "exactly_one": 752,
+          "neither": 175,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 243
+        }
+      },
+      "0.05": {
+        "threshold": 22.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2038,
+          "both": 692,
+          "exactly_one": 654,
+          "neither": 95,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1264
+        }
+      }
+    },
+    "pair_threshold": 45.0,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.12217228629442371,
+        "FMR": 0.1256769806388127,
+        "FNMR": 0.11866759195003469,
+        "false_matches": 34228,
+        "impostor": 272349,
+        "false_nonmatches": 171,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.328697278124759,
+        "FMR": 0.5771840542832909,
+        "FNMR": 0.11866759195003469,
+        "false_matches": 29942,
+        "impostor": 51876,
+        "false_nonmatches": 171,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.07328108203725628,
+        "FMR": 0.019440022134229587,
+        "FNMR": 0.11866759195003469,
+        "false_matches": 4286,
+        "impostor": 220473,
+        "false_nonmatches": 171,
+        "genuine": 1441
+      }
+    }
+  },
+  "NBIS regionale": {
+    "finger": {
+      "0.001": {
+        "threshold": 49.00000000000001,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1249,
+          "both": 273,
+          "exactly_one": 703,
+          "neither": 465,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 22
+        }
+      },
+      "0.01": {
+        "threshold": 36.00000000000001,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1646,
+          "both": 460,
+          "exactly_one": 726,
+          "neither": 255,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 248
+        }
+      },
+      "0.05": {
+        "threshold": 29.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1904,
+          "both": 614,
+          "exactly_one": 676,
+          "neither": 151,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1162
+        }
+      }
+    },
+    "pair_threshold": 18.895027624309392,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.16674193773430418,
+        "FMR": 0.16623890669692196,
+        "FNMR": 0.16724496877168632,
+        "false_matches": 45275,
+        "impostor": 272349,
+        "false_nonmatches": 241,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.27864523093530724,
+        "FMR": 0.46940781864445985,
+        "FNMR": 0.16724496877168632,
+        "false_matches": 24351,
+        "impostor": 51876,
+        "false_nonmatches": 241,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.1386949875948529,
+        "FMR": 0.09490504506220716,
+        "FNMR": 0.16724496877168632,
+        "false_matches": 20924,
+        "impostor": 220473,
+        "false_nonmatches": 241,
+        "genuine": 1441
+      }
+    }
+  },
+  "MCC globale": {
+    "finger": {
+      "0.001": {
+        "threshold": 0.029136244511407335,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2128,
+          "both": 791,
+          "exactly_one": 546,
+          "neither": 104,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.02252803892355921,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2542,
+          "both": 1122,
+          "exactly_one": 298,
+          "neither": 21,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.01905609196362391,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2741,
+          "both": 1307,
+          "exactly_one": 127,
+          "neither": 7,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 0.0542853415306269,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.10479201318895977,
+        "FMR": 0.1047956849483567,
+        "FNMR": 0.10478834142956281,
+        "false_matches": 28541,
+        "impostor": 272349,
+        "false_nonmatches": 151,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.285893283984887,
+        "FMR": 0.5501387925052047,
+        "FNMR": 0.10478834142956281,
+        "false_matches": 28539,
+        "impostor": 51876,
+        "false_nonmatches": 151,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.011693041778358332,
+        "FMR": 9.071405568935879e-06,
+        "FNMR": 0.10478834142956281,
+        "false_matches": 2,
+        "impostor": 220473,
+        "false_nonmatches": 151,
+        "genuine": 1441
+      }
+    }
+  },
+  "MCC regionale": {
+    "finger": {
+      "0.001": {
+        "threshold": 0.058846582586374825,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2188,
+          "both": 830,
+          "exactly_one": 528,
+          "neither": 83,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.04242779008603883,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2582,
+          "both": 1158,
+          "exactly_one": 266,
+          "neither": 17,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.034035244778898584,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2746,
+          "both": 1310,
+          "exactly_one": 126,
+          "neither": 5,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 0.03342201501731212,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.03955586398334489,
+        "FMR": 0.0395558639833449,
+        "FNMR": 0.0395558639833449,
+        "false_matches": 10773,
+        "impostor": 272349,
+        "false_nonmatches": 57,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.07279859665355846,
+        "FMR": 0.2066658955971933,
+        "FNMR": 0.0395558639833449,
+        "false_matches": 10721,
+        "impostor": 51876,
+        "false_nonmatches": 57,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.008307139649753043,
+        "FMR": 0.00023585654479233285,
+        "FNMR": 0.0395558639833449,
+        "false_matches": 52,
+        "impostor": 220473,
+        "false_nonmatches": 57,
+        "genuine": 1441
+      }
+    }
+  },
+  "DualeOverlap": {
+    "finger": {
+      "0.001": {
+        "threshold": 0.8445646166801454,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 303,
+          "both": 20,
+          "exactly_one": 263,
+          "neither": 1158,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.7609219551086427,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 776,
+          "both": 96,
+          "exactly_one": 584,
+          "neither": 761,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.646544098854065,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1506,
+          "both": 388,
+          "exactly_one": 730,
+          "neither": 323,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 0.8938869833946228,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.1471200555170021,
+        "FMR": 0.14712005551700208,
+        "FNMR": 0.14712005551700208,
+        "false_matches": 40068,
+        "impostor": 272349,
+        "false_nonmatches": 212,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.23942670984655717,
+        "FMR": 0.36878325237103865,
+        "FNMR": 0.14712005551700208,
+        "false_matches": 19131,
+        "impostor": 51876,
+        "false_nonmatches": 212,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.12283136710617626,
+        "FMR": 0.09496400919840525,
+        "FNMR": 0.14712005551700208,
+        "false_matches": 20937,
+        "impostor": 220473,
+        "false_nonmatches": 212,
+        "genuine": 1441
+      }
+    }
+  },
+  "Frammenti": {
+    "finger": {
+      "0.001": {
+        "threshold": 0.9126698374748231,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 308,
+          "both": 10,
+          "exactly_one": 288,
+          "neither": 1143,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.8619476556777955,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 794,
+          "both": 94,
+          "exactly_one": 606,
+          "neither": 741,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.7838152050971986,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1473,
+          "both": 352,
+          "exactly_one": 769,
+          "neither": 320,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 1.1782042980194092,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.12369239468476109,
+        "FMR": 0.12385945973732233,
+        "FNMR": 0.12352532963219987,
+        "false_matches": 33733,
+        "impostor": 272349,
+        "false_nonmatches": 178,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.21784640296090677,
+        "FMR": 0.32541059449456394,
+        "FNMR": 0.12352532963219987,
+        "false_matches": 16881,
+        "impostor": 51876,
+        "false_nonmatches": 178,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.09570559660366576,
+        "FMR": 0.07643566332385371,
+        "FNMR": 0.12352532963219987,
+        "false_matches": 16852,
+        "impostor": 220473,
+        "false_nonmatches": 178,
+        "genuine": 1441
+      }
+    }
+  },
+  "NBIS globale + DualeOverlap": {
+    "finger": {
+      "0.001": {
+        "threshold": 28.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 391,
+          "both": 194,
+          "exactly_one": 3,
+          "neither": 1244,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 16
+        }
+      },
+      "0.01": {
+        "threshold": 20.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 392,
+          "both": 195,
+          "exactly_one": 2,
+          "neither": 1244,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 203
+        }
+      },
+      "0.05": {
+        "threshold": 13.000000000000002,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 394,
+          "both": 197,
+          "exactly_one": 0,
+          "neither": 1244,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1235
+        }
+      }
+    },
+    "pair_threshold": 2.032660988711781,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.1583868492265439,
+        "FMR": 0.15855024251970817,
+        "FNMR": 0.1582234559333796,
+        "false_matches": 43181,
+        "impostor": 272349,
+        "false_nonmatches": 228,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.21027064538514917,
+        "FMR": 0.2506554090523556,
+        "FNMR": 0.1582234559333796,
+        "false_matches": 13003,
+        "impostor": 51876,
+        "false_nonmatches": 228,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.13683761730461325,
+        "FMR": 0.13687843862967347,
+        "FNMR": 0.1582234559333796,
+        "false_matches": 30178,
+        "impostor": 220473,
+        "false_nonmatches": 228,
+        "genuine": 1441
+      }
+    }
+  },
+  "NBIS globale + Frammenti": {
+    "finger": {
+      "0.001": {
+        "threshold": 28.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 391,
+          "both": 194,
+          "exactly_one": 3,
+          "neither": 1244,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 16
+        }
+      },
+      "0.01": {
+        "threshold": 20.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 392,
+          "both": 195,
+          "exactly_one": 2,
+          "neither": 1244,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 203
+        }
+      },
+      "0.05": {
+        "threshold": 13.000000000000002,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 394,
+          "both": 197,
+          "exactly_one": 0,
+          "neither": 1244,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1235
+        }
+      }
+    },
+    "pair_threshold": 2.030769621960366,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.15839419274533778,
+        "FMR": 0.15856492955729598,
+        "FNMR": 0.1582234559333796,
+        "false_matches": 43185,
+        "impostor": 272349,
+        "false_nonmatches": 228,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.2128922815945717,
+        "FMR": 0.2506361323155216,
+        "FNMR": 0.1582234559333796,
+        "false_matches": 13002,
+        "impostor": 51876,
+        "false_nonmatches": 228,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.1368670993727123,
+        "FMR": 0.13690111714359582,
+        "FNMR": 0.1582234559333796,
+        "false_matches": 30183,
+        "impostor": 220473,
+        "false_nonmatches": 228,
+        "genuine": 1441
+      }
+    }
+  },
+  "NBIS regionale + DualeOverlap": {
+    "finger": {
+      "0.001": {
+        "threshold": 1.6913835997364286,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1335,
+          "both": 156,
+          "exactly_one": 1023,
+          "neither": 262,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 1.3040689353713009,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1835,
+          "both": 495,
+          "exactly_one": 845,
+          "neither": 101,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.9627777026932719,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2235,
+          "both": 827,
+          "exactly_one": 581,
+          "neither": 33,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 1.3655422575202845,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.05839566144909654,
+        "FMR": 0.05849847071221117,
+        "FNMR": 0.05829285218598196,
+        "false_matches": 15932,
+        "impostor": 272349,
+        "false_nonmatches": 84,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.12288919731667823,
+        "FMR": 0.2554938699976868,
+        "FNMR": 0.05829285218598196,
+        "false_matches": 13254,
+        "impostor": 51876,
+        "false_nonmatches": 84,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.03608605135322694,
+        "FMR": 0.012146612056805142,
+        "FNMR": 0.05829285218598196,
+        "false_matches": 2678,
+        "impostor": 220473,
+        "false_nonmatches": 84,
+        "genuine": 1441
+      }
+    }
+  },
+  "NBIS regionale + Frammenti": {
+    "finger": {
+      "0.001": {
+        "threshold": 42.00000000000001,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 598,
+          "both": 272,
+          "exactly_one": 54,
+          "neither": 1115,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 24
+        }
+      },
+      "0.01": {
+        "threshold": 31.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 646,
+          "both": 316,
+          "exactly_one": 14,
+          "neither": 1111,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 213
+        }
+      },
+      "0.05": {
+        "threshold": 23.000000000000004,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 659,
+          "both": 328,
+          "exactly_one": 3,
+          "neither": 1110,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1154
+        }
+      }
+    },
+    "pair_threshold": 2.0604761218965644,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.23795571123815396,
+        "FMR": 0.23788227605021497,
+        "FNMR": 0.238029146426093,
+        "false_matches": 64787,
+        "impostor": 272349,
+        "false_nonmatches": 343,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.26162387231089523,
+        "FMR": 0.27108875009638367,
+        "FNMR": 0.238029146426093,
+        "false_matches": 14063,
+        "impostor": 51876,
+        "false_nonmatches": 343,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.23026402325908385,
+        "FMR": 0.23006898803935175,
+        "FNMR": 0.238029146426093,
+        "false_matches": 50724,
+        "impostor": 220473,
+        "false_nonmatches": 343,
+        "genuine": 1441
+      }
+    }
+  },
+  "MCC globale + DualeOverlap": {
+    "finger": {
+      "0.001": {
+        "threshold": 1.6580332401231213,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2030,
+          "both": 596,
+          "exactly_one": 838,
+          "neither": 7,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.6352096353700428,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2623,
+          "both": 1183,
+          "exactly_one": 257,
+          "neither": 1,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.20475211792243078,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2808,
+          "both": 1367,
+          "exactly_one": 74,
+          "neither": 0,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 2.464084247401715,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.022247190186121497,
+        "FMR": 0.022287579539487935,
+        "FNMR": 0.02220680083275503,
+        "false_matches": 6070,
+        "impostor": 272349,
+        "false_nonmatches": 32,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.04024982650936849,
+        "FMR": 0.11691340889814172,
+        "FNMR": 0.02220680083275503,
+        "false_matches": 6065,
+        "impostor": 51876,
+        "false_nonmatches": 32,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.0019934413737736764,
+        "FMR": 2.2678513922339698e-05,
+        "FNMR": 0.02220680083275503,
+        "false_matches": 5,
+        "impostor": 220473,
+        "false_nonmatches": 32,
+        "genuine": 1441
+      }
+    }
+  },
+  "MCC globale + Frammenti": {
+    "finger": {
+      "0.001": {
+        "threshold": 0.8014276776943868,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1668,
+          "both": 238,
+          "exactly_one": 1192,
+          "neither": 11,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.42318761565994417,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2424,
+          "both": 984,
+          "exactly_one": 456,
+          "neither": 1,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.27984053293310673,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2727,
+          "both": 1286,
+          "exactly_one": 155,
+          "neither": 0,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 0.8081700069975057,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.018841633345450123,
+        "FMR": 0.018946278488263222,
+        "FNMR": 0.018736988202637056,
+        "false_matches": 5160,
+        "impostor": 272349,
+        "false_nonmatches": 27,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.03957514072017888,
+        "FMR": 0.09908242732670214,
+        "FNMR": 0.018736988202637056,
+        "false_matches": 5140,
+        "impostor": 51876,
+        "false_nonmatches": 27,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.002081887578070801,
+        "FMR": 9.071405568935879e-05,
+        "FNMR": 0.018736988202637056,
+        "false_matches": 20,
+        "impostor": 220473,
+        "false_nonmatches": 27,
+        "genuine": 1441
+      }
+    }
+  },
+  "MCC regionale + DualeOverlap": {
+    "finger": {
+      "0.001": {
+        "threshold": 1.2899493299257447,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2323,
+          "both": 884,
+          "exactly_one": 555,
+          "neither": 2,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.7885281035875723,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2660,
+          "both": 1219,
+          "exactly_one": 222,
+          "neither": 0,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.5034015707979298,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2772,
+          "both": 1331,
+          "exactly_one": 110,
+          "neither": 0,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 1.9879214402591894,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.015351626038648952,
+        "FMR": 0.015436076504778795,
+        "FNMR": 0.015267175572519083,
+        "false_matches": 4204,
+        "impostor": 272349,
+        "false_nonmatches": 22,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.02567661346287299,
+        "FMR": 0.0808273575449148,
+        "FNMR": 0.015267175572519083,
+        "false_matches": 4193,
+        "impostor": 51876,
+        "false_nonmatches": 22,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.0027758501040944013,
+        "FMR": 4.9892730629147335e-05,
+        "FNMR": 0.015267175572519083,
+        "false_matches": 11,
+        "impostor": 220473,
+        "false_nonmatches": 22,
+        "genuine": 1441
+      }
+    }
+  },
+  "MCC regionale + Frammenti": {
+    "finger": {
+      "0.001": {
+        "threshold": 0.7272631532916707,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 1902,
+          "both": 470,
+          "exactly_one": 962,
+          "neither": 9,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 25
+        }
+      },
+      "0.01": {
+        "threshold": 0.4867184371564945,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2535,
+          "both": 1095,
+          "exactly_one": 345,
+          "neither": 1,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 259
+        }
+      },
+      "0.05": {
+        "threshold": 0.3820915284275386,
+        "validation": {
+          "chimeras": 1441,
+          "donor_claims": 2882,
+          "donor_claims_accepted": 2750,
+          "both": 1309,
+          "exactly_one": 132,
+          "neither": 0,
+          "outsider_claims": 25938,
+          "outsider_claims_accepted": 1296
+        }
+      }
+    },
+    "pair_threshold": 0.6216785941312092,
+    "pair_validation": {
+      "tutte": {
+        "EER": 0.008197202853691415,
+        "FMR": 0.00806685539509967,
+        "FNMR": 0.008327550312283136,
+        "false_matches": 2197,
+        "impostor": 272349,
+        "false_nonmatches": 12,
+        "genuine": 1441
+      },
+      "un_donatore_condiviso": {
+        "EER": 0.018736988202637042,
+        "FMR": 0.04123294008790192,
+        "FNMR": 0.008327550312283136,
+        "false_matches": 2139,
+        "impostor": 51876,
+        "false_nonmatches": 12,
+        "genuine": 1441
+      },
+      "nessun_donatore_condiviso": {
+        "EER": 0.0015512103522880465,
+        "FMR": 0.0002630707614991405,
+        "FNMR": 0.008327550312283136,
+        "false_matches": 58,
+        "impostor": 220473,
+        "false_nonmatches": 12,
+        "genuine": 1441
+      }
+    }
+  }
+}
