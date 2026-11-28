@@ -16,10 +16,6 @@
     "sha256": "f0b26861f9ca6ca32bd78c71062caf1de0b7914b6152118fe1bd6f0269b5a46b"
   },
   {
-    "file": "README.md",
-    "sha256": "0ec6650a4c20f224a5f8b823edcf303a7392d4cdb5036412c9aecbc12ff95694"
-  },
-  {
     "file": "THIRD_PARTY.md",
     "sha256": "fed06ad3405ba88701af64ea887a7c405afb8aefaa0c4a0fbbab12d2b99f2363"
   },
